@@ -9,6 +9,7 @@ from fastapi_utils.tasks import repeat_every
 
 from config import LOG_FORMAT, LOG_FORMAT_DATE, cycle_minimun
 from dependencies import APPLICATION_PATH, get_version, logo, str2bool, title, title_warning
+from deprecation import log_deprecation_warning
 from init import CONFIG, DB
 from models.jobs import Job
 from routers import account, action, data, html, info
@@ -122,6 +123,7 @@ if __name__ == "__main__":
     # exit()
 
     logo(get_version())
+    log_deprecation_warning()
     log_config = uvicorn.config.LOGGING_CONFIG
     log_config["formatters"]["access"]["fmt"] = LOG_FORMAT
     log_config["formatters"]["access"]["datefmt"] = LOG_FORMAT_DATE

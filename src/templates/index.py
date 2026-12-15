@@ -1,6 +1,7 @@
 import markdown
 from jinja2 import Template
 
+from deprecation import deprecation_banner_html
 from dependencies import APPLICATION_PATH
 from templates.loading import Loading
 from templates.models.configuration import Configuration
@@ -52,5 +53,6 @@ class Index:
             ),
             configuration=self.configuration_div.html().strip(),
             menu=self.menu.html(),
+            deprecation_banner=deprecation_banner_html(),
         )
         return html

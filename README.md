@@ -1,5 +1,11 @@
 # MyElectricalData
 
+> ⚠️ **DÉPRÉCIÉ / DEPRECATED**
+>
+> **FR** : MyElectricalData V1 (ce dépôt) n'est plus maintenue et sa passerelle est arrêtée : ce client ne fonctionne plus. Utilisez la V2 : <https://www.v2.myelectricaldata.fr> (dépôt : <https://github.com/MyElectricalData/myelectricaldata_new>). Guide de migration : <https://myelectricaldata.github.io/myelectricaldata_new/local-client/migration-v1>
+>
+> **EN** : MyElectricalData V1 (this repository) is no longer maintained and its gateway has been shut down: this client no longer works. Use V2: <https://www.v2.myelectricaldata.fr> (repository: <https://github.com/MyElectricalData/myelectricaldata_new>). Migration guide: <https://myelectricaldata.github.io/myelectricaldata_new/local-client/migration-v1>
+
 ![Supports aarch64 Architecture][aarch64-shield] ![Supports amd64 Architecture][amd64-shield] ![Supports armhf Architecture][armhf-shield] ![Supports armv7 Architecture][armv7-shield]
 
 ## Francais

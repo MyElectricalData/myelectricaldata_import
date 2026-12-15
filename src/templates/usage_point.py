@@ -8,6 +8,7 @@ from jinja2 import Template
 from mergedeep import Strategy, merge
 
 from dependencies import APPLICATION_PATH, get_version
+from deprecation import deprecation_banner_html
 from init import CONFIG, DB
 from models.stat import Stat
 from templates.models.configuration import Configuration
@@ -195,6 +196,7 @@ class UsagePoint:
                 select_usage_points=self.usage_point_select.html(),
                 javascript_loader=open(f"{self.application_path}/templates/html/head.html").read(),
                 side_menu=self.side_menu.html(),
+                deprecation_banner=deprecation_banner_html(),
                 javascript=self.javascript,
                 # configuration=self.configuration_div.html().strip(),
                 menu=self.menu.html(),
@@ -553,6 +555,7 @@ class UsagePoint:
                 javascript_loader=open(f"{self.application_path}/templates/html/head.html").read(),
                 body=body,
                 side_menu=self.side_menu.html(),
+                deprecation_banner=deprecation_banner_html(),
                 javascript=(
                     self.configuration_div.javascript()
                     + self.side_menu.javascript()
